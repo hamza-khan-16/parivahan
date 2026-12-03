@@ -1,0 +1,8 @@
+{
+  "name": "Parivahan One — Transport Services Prototype",
+  "description": "Independent citizen transport services prototype inspired by India's Parivahan ecosystem, featuring Sarathi DL, Vahan RC, eChallan fraud checks, Digital Document Wallet with browser OCR, Smart RTO Locator, Multilingual Voice AI, and RBAC Admin Console.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

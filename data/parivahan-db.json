@@ -1,0 +1,1638 @@
+{
+  "users": [
+    {
+      "id": "usr_aarav",
+      "fullName": "Aarav Sharma",
+      "email": "aarav@parivahan-citizen.in",
+      "mobile": "9810048412",
+      "role": "Fleet Owner",
+      "state": "Delhi",
+      "passwordSalt": "3da231910dc33636573a3b5005cccc8c",
+      "passwordHash": "745ee446f52381686954da16b11f59b3385a01ffd13713d68d577157242160978b5f8b861809bf949dbb82791f72f5fbdeba434efca065de75cfca26d3755210",
+      "createdAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": "usr_priya",
+      "fullName": "Priya Kulkarni",
+      "email": "priya@bharatfleet.in",
+      "mobile": "9765080901",
+      "role": "Fleet Owner",
+      "state": "Maharashtra",
+      "passwordSalt": "9282bc3f10fcd7db86e94154f967bc94",
+      "passwordHash": "0026847112b9170f3c6253116e535a9aafb91a9d7d75400f41629ebf733aba2b042af6286a2a27a77b43be62dff936605e13850884a7edeee4779b4fe1ceef19",
+      "createdAt": "2026-11-12T10:30:00.000Z"
+    }
+  ],
+  "rtos": [
+    {
+      "code": "DL-14",
+      "name": "Sarai Kale Khan Automated Track (ADTT)",
+      "state": "Delhi",
+      "city": "New Delhi",
+      "address": "Ring Road, Sarai Kale Khan, New Delhi 110013",
+      "lat": 28.5893,
+      "lng": 77.2591,
+      "hasSmartTrack": true,
+      "avgWaitMins": 16,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 13,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 24,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 26,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 17,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 10,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 8,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "DL14-B1",
+          "label": "Bay 01 · 8-Track Two-Wheeler",
+          "testModule": "8-Track Two-Wheeler",
+          "vehicleClass": "MCWG / MCWOG",
+          "status": "Testing Live",
+          "activeCandidate": "Aarav Sharma",
+          "activeAppId": "DL2026DL0100482",
+          "sensorsActive": [
+            "RFID Gate",
+            "Overhead Stereo Cam",
+            "Kerb Ultrasonic"
+          ],
+          "avgPassRate": 74,
+          "lastRunScore": 88
+        },
+        {
+          "bayId": "DL14-B2",
+          "label": "Bay 02 · H-Track Parallel Park",
+          "testModule": "H-Track Parallel Park",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "LiDAR Boundary",
+            "ANPR Plate Reader",
+            "Stop-Line Loop"
+          ],
+          "avgPassRate": 68,
+          "lastRunScore": 91
+        },
+        {
+          "bayId": "DL14-B3",
+          "label": "Bay 03 · Up-Gradient Ramp",
+          "testModule": "Up-Gradient Ramp",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "Incline Rollback Sensor",
+            "Axle Trigger",
+            "HD Cam"
+          ],
+          "avgPassRate": 79,
+          "lastRunScore": 84
+        },
+        {
+          "bayId": "DL14-B4",
+          "label": "Bay 04 · Reverse-S Precision",
+          "testModule": "Reverse-S Precision",
+          "vehicleClass": "LMV",
+          "status": "Testing Live",
+          "activeCandidate": "Neha Deshmukh",
+          "activeAppId": "DL2026DL0100910",
+          "sensorsActive": [
+            "Kerb Pressure Pad",
+            "Overhead Cam",
+            "RFID Gate"
+          ],
+          "avgPassRate": 65,
+          "lastRunScore": 78
+        }
+      ]
+    },
+    {
+      "code": "DL-04",
+      "name": "Janakpuri Zonal RTO & ADTT",
+      "state": "Delhi",
+      "city": "New Delhi",
+      "address": "District Centre, Janakpuri, New Delhi 110058",
+      "lat": 28.6289,
+      "lng": 77.0815,
+      "hasSmartTrack": true,
+      "avgWaitMins": 22,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 15,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 26,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 27,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 19,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 12,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 9,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "DL04-B1",
+          "label": "Bay 01 · H-Track Parallel Park",
+          "testModule": "H-Track Parallel Park",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "LiDAR Boundary",
+            "ANPR Plate Reader"
+          ],
+          "avgPassRate": 71,
+          "lastRunScore": 86
+        },
+        {
+          "bayId": "DL04-B2",
+          "label": "Bay 02 · Signal Junction",
+          "testModule": "Signal Junction",
+          "vehicleClass": "LMV",
+          "status": "Testing Live",
+          "activeCandidate": "Rohan Verma",
+          "activeAppId": "DL2026DL0401122",
+          "sensorsActive": [
+            "Traffic Signal Sync",
+            "Stop-Line Radar"
+          ],
+          "avgPassRate": 83,
+          "lastRunScore": 92
+        }
+      ]
+    },
+    {
+      "code": "MH-02",
+      "name": "Andheri West RTO (Mumbai West)",
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "address": "Versova Link Road, Andheri West, Mumbai 400053",
+      "lat": 19.1364,
+      "lng": 72.8277,
+      "hasSmartTrack": true,
+      "avgWaitMins": 24,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 14,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 25,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 27,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 18,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 11,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 9,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "MH02-B1",
+          "label": "Bay 01 · H-Track Parallel Park",
+          "testModule": "H-Track Parallel Park",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "LiDAR Boundary",
+            "ANPR Plate Reader",
+            "Kerb Ultrasonic"
+          ],
+          "avgPassRate": 72,
+          "lastRunScore": 89
+        },
+        {
+          "bayId": "MH02-B2",
+          "label": "Bay 02 · 8-Track Two-Wheeler",
+          "testModule": "8-Track Two-Wheeler",
+          "vehicleClass": "MCWG / MCWOG",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "RFID Gate",
+            "Overhead Stereo Cam"
+          ],
+          "avgPassRate": 77,
+          "lastRunScore": 85
+        }
+      ]
+    },
+    {
+      "code": "KA-01",
+      "name": "Koramangala Central RTO & Track",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "address": "BDA Complex, 3rd Block Koramangala, Bengaluru 560034",
+      "lat": 12.9344,
+      "lng": 77.6263,
+      "hasSmartTrack": true,
+      "avgWaitMins": 19,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 12,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 23,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 25,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 16,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 9,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 7,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "KA01-B1",
+          "label": "Bay 01 · Reverse-S Precision",
+          "testModule": "Reverse-S Precision",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "Kerb Pressure Pad",
+            "Overhead Cam",
+            "RFID Gate"
+          ],
+          "avgPassRate": 70,
+          "lastRunScore": 87
+        },
+        {
+          "bayId": "KA01-B2",
+          "label": "Bay 02 · Up-Gradient Ramp",
+          "testModule": "Up-Gradient Ramp",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "Incline Rollback Sensor",
+            "Axle Trigger"
+          ],
+          "avgPassRate": 81,
+          "lastRunScore": 90
+        }
+      ]
+    },
+    {
+      "code": "MH-12",
+      "name": "Pune Sangamwadi RTO & ADTT",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "address": "Raja Bahadur Mill Road, Sangamwadi, Pune 411001",
+      "lat": 18.5326,
+      "lng": 73.8617,
+      "hasSmartTrack": true,
+      "avgWaitMins": 18,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 13,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 24,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 26,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 17,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 10,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 8,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "MH12-B1",
+          "label": "Bay 01 · 8-Track Two-Wheeler",
+          "testModule": "8-Track Two-Wheeler",
+          "vehicleClass": "MCWG / MCWOG",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "RFID Gate",
+            "Overhead Stereo Cam"
+          ],
+          "avgPassRate": 76,
+          "lastRunScore": 84
+        }
+      ]
+    },
+    {
+      "code": "UP-16",
+      "name": "Gautam Buddha Nagar (Noida Sector 32)",
+      "state": "Uttar Pradesh",
+      "city": "Noida",
+      "address": "ARTO Complex, Sector 32, Noida 201301",
+      "lat": 28.5762,
+      "lng": 77.3596,
+      "hasSmartTrack": true,
+      "avgWaitMins": 21,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 14,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 25,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 27,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 18,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 11,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 9,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "UP16-B1",
+          "label": "Bay 01 · Up-Gradient Ramp",
+          "testModule": "Up-Gradient Ramp",
+          "vehicleClass": "LMV-TR",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "Incline Rollback Sensor",
+            "Axle Trigger"
+          ],
+          "avgPassRate": 75,
+          "lastRunScore": 82
+        }
+      ]
+    },
+    {
+      "code": "TS-09",
+      "name": "Hyderabad Central (Khairatabad) RTA",
+      "state": "Telangana",
+      "city": "Hyderabad",
+      "address": "Somajiguda Circle, Khairatabad, Hyderabad 500082",
+      "lat": 17.4193,
+      "lng": 78.4601,
+      "hasSmartTrack": true,
+      "avgWaitMins": 17,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 12,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 23,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 25,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 16,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 9,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 7,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "TS09-B1",
+          "label": "Bay 01 · H-Track Parallel Park",
+          "testModule": "H-Track Parallel Park",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "LiDAR Boundary",
+            "ANPR Plate Reader"
+          ],
+          "avgPassRate": 73,
+          "lastRunScore": 88
+        }
+      ]
+    },
+    {
+      "code": "TN-01",
+      "name": "Chennai Central (Ayanavaram) RTO & Track",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "address": "Anderson Road, Ayanavaram, Chennai 600023",
+      "lat": 13.0989,
+      "lng": 80.2336,
+      "hasSmartTrack": true,
+      "avgWaitMins": 20,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 13,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 24,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 26,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 17,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 10,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 8,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "TN01-B1",
+          "label": "Bay 01 · Reverse-S & Ramp",
+          "testModule": "Reverse-S Precision",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "LiDAR Boundary",
+            "ANPR Plate Reader"
+          ],
+          "avgPassRate": 74,
+          "lastRunScore": 86
+        }
+      ]
+    },
+    {
+      "code": "GJ-01",
+      "name": "Ahmedabad Subhash Bridge RTO & ADTT",
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "address": "Subhash Bridge Circle, Keshav Nagar, Ahmedabad 380027",
+      "lat": 23.0628,
+      "lng": 72.5829,
+      "hasSmartTrack": true,
+      "avgWaitMins": 15,
+      "slots": [
+        {
+          "windowId": "09:30",
+          "timeLabel": "09:30 AM – 10:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 12,
+          "predictedWaitMins": 14,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "10:30",
+          "timeLabel": "10:30 AM – 11:30 AM",
+          "totalCapacity": 28,
+          "bookedCount": 23,
+          "predictedWaitMins": 38,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "11:30",
+          "timeLabel": "11:30 AM – 12:30 PM",
+          "totalCapacity": 28,
+          "bookedCount": 25,
+          "predictedWaitMins": 46,
+          "crowdLevel": "Peak"
+        },
+        {
+          "windowId": "14:00",
+          "timeLabel": "02:00 PM – 03:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 16,
+          "predictedWaitMins": 19,
+          "crowdLevel": "Moderate"
+        },
+        {
+          "windowId": "15:00",
+          "timeLabel": "03:00 PM – 04:00 PM",
+          "totalCapacity": 28,
+          "bookedCount": 9,
+          "predictedWaitMins": 11,
+          "crowdLevel": "Low"
+        },
+        {
+          "windowId": "16:00",
+          "timeLabel": "04:00 PM – 05:00 PM",
+          "totalCapacity": 24,
+          "bookedCount": 7,
+          "predictedWaitMins": 9,
+          "crowdLevel": "Low"
+        }
+      ],
+      "bays": [
+        {
+          "bayId": "GJ01-B1",
+          "label": "Bay 01 · H-Track Parallel Park",
+          "testModule": "H-Track Parallel Park",
+          "vehicleClass": "LMV",
+          "status": "Available",
+          "activeCandidate": null,
+          "activeAppId": null,
+          "sensorsActive": [
+            "Overhead Stereo Cam",
+            "Kerb Ultrasonic"
+          ],
+          "avgPassRate": 78,
+          "lastRunScore": 91
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": "DL2026DL0100482",
+      "ownerUserId": "usr_aarav",
+      "applicantName": "Aarav Sharma",
+      "mobileMasked": "+91 98*** **412",
+      "category": "Driving Licence",
+      "serviceName": "New Driving Licence (LMV + MCWG)",
+      "rtoCode": "DL-14",
+      "rtoName": "Sarai Kale Khan Automated Track (ADTT)",
+      "state": "Delhi",
+      "submittedDate": "2026-11-26",
+      "estimatedCompletion": "2026-12-06",
+      "currentStage": 4,
+      "overallStatus": "Track Test Pending",
+      "feePaid": 1000,
+      "counterNo": "ADTT Bay 01",
+      "dispatchTrackingNo": null,
+      "vehicleRegNo": null,
+      "trackEvaluation": {
+        "trackCenter": "Sarai Kale Khan ADTT",
+        "testType": "8-Track Two-Wheeler & H-Park",
+        "score": 0,
+        "verdict": "SCHEDULED",
+        "kerbTouches": 0,
+        "rollbackDegrees": 0,
+        "elapsedSeconds": 0
+      },
+      "milestones": [
+        {
+          "step": 1,
+          "title": "Application Submitted",
+          "department": "Sarathi Portal",
+          "status": "completed",
+          "timestamp": "2026-11-26 10:14 IST",
+          "remarks": "Form 2 & Form 1A uploaded digitally."
+        },
+        {
+          "step": 2,
+          "title": "Fee & Aadhaar e-KYC Verified",
+          "department": "e-Treasury / UIDAI",
+          "status": "completed",
+          "timestamp": "2026-11-26 10:18 IST",
+          "remarks": "INR 1,000 fee receipt #SRT994120 settled."
+        },
+        {
+          "step": 3,
+          "title": "Document Scrutiny",
+          "department": "Licensing Clerk",
+          "status": "completed",
+          "timestamp": "2026-11-28 14:40 IST",
+          "remarks": "Learner Licence #DL14-2026-LL9012 verified."
+        },
+        {
+          "step": 4,
+          "title": "Biometric & Smart Track Test",
+          "department": "ADTT Sensor Grid",
+          "status": "in_progress",
+          "timestamp": "2026-12-02 11:00 IST",
+          "remarks": "Assigned to Sarai Kale Khan Bay 01."
+        },
+        {
+          "step": 5,
+          "title": "MVI / RTO Officer Approval",
+          "department": "Licensing Authority",
+          "status": "pending",
+          "timestamp": null,
+          "remarks": "Awaiting automated track score upload."
+        },
+        {
+          "step": 6,
+          "title": "Smart Card Dispatch",
+          "department": "India Post Speed Post",
+          "status": "pending",
+          "timestamp": null,
+          "remarks": "PVC QR Smart Card printing queued post-approval."
+        }
+      ]
+    },
+    {
+      "id": "MH02RC2690114",
+      "ownerUserId": "usr_priya",
+      "applicantName": "Priya Kulkarni",
+      "mobileMasked": "+91 97*** **809",
+      "category": "Vehicle RC",
+      "serviceName": "Transfer of Ownership (Form 29/30)",
+      "rtoCode": "MH-02",
+      "rtoName": "Andheri West RTO (Mumbai West)",
+      "state": "Maharashtra",
+      "submittedDate": "2026-11-20",
+      "estimatedCompletion": "2026-12-04",
+      "currentStage": 5,
+      "overallStatus": "Approved",
+      "feePaid": 1450,
+      "counterNo": "Vahan Counter 06",
+      "dispatchTrackingNo": "EM884129044IN",
+      "vehicleRegNo": "MH02ER9044",
+      "trackEvaluation": null,
+      "milestones": [
+        {
+          "step": 1,
+          "title": "Application Submitted",
+          "department": "Vahan 4.0 Citizen Portal",
+          "status": "completed",
+          "timestamp": "2026-11-20 09:42 IST",
+          "remarks": "Buyer & seller Aadhaar OTP consent captured."
+        },
+        {
+          "step": 2,
+          "title": "Fee & Tax Clearance Verified",
+          "department": "GRAS Maharashtra",
+          "status": "completed",
+          "timestamp": "2026-11-20 09:45 IST",
+          "remarks": "Zero pending eChallan verified."
+        },
+        {
+          "step": 3,
+          "title": "Document Scrutiny",
+          "department": "Vahan Cell",
+          "status": "completed",
+          "timestamp": "2026-11-22 12:15 IST",
+          "remarks": "Insurance, PUCC & Chassis imprint verified."
+        },
+        {
+          "step": 4,
+          "title": "Biometric & Chassis Verification",
+          "department": "RTO Counter 06",
+          "status": "completed",
+          "timestamp": "2026-11-25 15:20 IST",
+          "remarks": "Physical verification cleared by MVI."
+        },
+        {
+          "step": 5,
+          "title": "ARTO Officer Approval",
+          "department": "Registering Authority",
+          "status": "completed",
+          "timestamp": "2026-11-29 16:05 IST",
+          "remarks": "Digital RC updated in mParivahan & DigiLocker."
+        },
+        {
+          "step": 6,
+          "title": "Smart Card Dispatch",
+          "department": "India Post Speed Post",
+          "status": "in_progress",
+          "timestamp": "2026-12-01 11:30 IST",
+          "remarks": "Printed at Mumbai Central Hub; tracking EM884129044IN."
+        }
+      ]
+    },
+    {
+      "id": "KA01LL2644901",
+      "ownerUserId": "usr_priya",
+      "applicantName": "Vikramaditya Rao",
+      "mobileMasked": "+91 99*** **315",
+      "category": "Learner Licence",
+      "serviceName": "Contactless Learner Licence (e-KYC)",
+      "rtoCode": "KA-01",
+      "rtoName": "Koramangala Central RTO",
+      "state": "Karnataka",
+      "submittedDate": "2026-12-01",
+      "estimatedCompletion": "2026-12-03",
+      "currentStage": 3,
+      "overallStatus": "Under Scrutiny",
+      "feePaid": 500,
+      "counterNo": "Faceless Online Desk",
+      "dispatchTrackingNo": null,
+      "vehicleRegNo": null,
+      "trackEvaluation": null,
+      "milestones": [
+        {
+          "step": 1,
+          "title": "Application Submitted",
+          "department": "Sarathi Faceless",
+          "status": "completed",
+          "timestamp": "2026-12-01 14:22 IST",
+          "remarks": "Aadhaar contactless authentication completed."
+        },
+        {
+          "step": 2,
+          "title": "Fee & Online LL Test",
+          "department": "Sarathi AI Proctoring",
+          "status": "completed",
+          "timestamp": "2026-12-01 15:05 IST",
+          "remarks": "Scored 14/15 in Road Signs & Safety Quiz."
+        },
+        {
+          "step": 3,
+          "title": "Document Scrutiny",
+          "department": "Koramangala Faceless Pool",
+          "status": "in_progress",
+          "timestamp": "2026-12-02 10:10 IST",
+          "remarks": "Age & address proof auto-verification queued."
+        },
+        {
+          "step": 4,
+          "title": "E-Sign Issuance",
+          "department": "Licensing Officer",
+          "status": "pending",
+          "timestamp": null,
+          "remarks": "No RTO visit required for contactless LL."
+        },
+        {
+          "step": 5,
+          "title": "Digital LL Activation",
+          "department": "mParivahan Sync",
+          "status": "pending",
+          "timestamp": null,
+          "remarks": "PDF & QR token generated instantly on approval."
+        },
+        {
+          "step": 6,
+          "title": "Archive & Eligibility Lock",
+          "department": "Sarathi Core",
+          "status": "pending",
+          "timestamp": null,
+          "remarks": "30-day window opens for Permanent DL test."
+        }
+      ]
+    },
+    {
+      "id": "UP16FC2678310",
+      "ownerUserId": "usr_aarav",
+      "applicantName": "Aarav Sharma (Logistics Fleet)",
+      "mobileMasked": "+91 94*** **670",
+      "category": "Fitness & Permit",
+      "serviceName": "Commercial Fitness Certificate Renewal (Form 38)",
+      "rtoCode": "UP-16",
+      "rtoName": "Gautam Buddha Nagar (Noida Sector 32)",
+      "state": "Uttar Pradesh",
+      "submittedDate": "2026-11-28",
+      "estimatedCompletion": "2026-12-05",
+      "currentStage": 4,
+      "overallStatus": "Track Test Pending",
+      "feePaid": 1800,
+      "counterNo": "ATS Inspection Lane 2",
+      "dispatchTrackingNo": null,
+      "vehicleRegNo": "UP16AT3319",
+      "trackEvaluation": {
+        "trackCenter": "Noida ATS Inspection Center",
+        "testType": "Brake, Headlight & Emission Lane",
+        "score": 91,
+        "verdict": "PASS",
+        "kerbTouches": 0,
+        "rollbackDegrees": 1.2,
+        "elapsedSeconds": 215
+      },
+      "milestones": [
+        {
+          "step": 1,
+          "title": "Application Submitted",
+          "department": "Vahan Commercial",
+          "status": "completed",
+          "timestamp": "2026-11-28 08:50 IST",
+          "remarks": "Form 38 & AIS-140 VLTD certificate uploaded."
+        },
+        {
+          "step": 2,
+          "title": "Fee & Road Tax Verified",
+          "department": "UP Transport Treasury",
+          "status": "completed",
+          "timestamp": "2026-11-28 09:02 IST",
+          "remarks": "Quarterly permit tax cleared."
+        },
+        {
+          "step": 3,
+          "title": "Document Scrutiny",
+          "department": "ARTO Technical",
+          "status": "completed",
+          "timestamp": "2026-11-29 11:45 IST",
+          "remarks": "Reflective tape & speed governor validated."
+        },
+        {
+          "step": 4,
+          "title": "Automated Fitness Lane Check",
+          "department": "ATS Noida",
+          "status": "completed",
+          "timestamp": "2026-12-01 13:18 IST",
+          "remarks": "Automated roller brake & axle test passed (91/100)."
+        },
+        {
+          "step": 5,
+          "title": "MVI Counter-Signature",
+          "department": "Motor Vehicle Inspector",
+          "status": "in_progress",
+          "timestamp": "2026-12-02 09:30 IST",
+          "remarks": "Pending final digital signature."
+        },
+        {
+          "step": 6,
+          "title": "Digital Fitness Certificate",
+          "department": "Vahan Cloud",
+          "status": "pending",
+          "timestamp": null,
+          "remarks": "QR-enabled Form 38 certificate."
+        }
+      ]
+    },
+    {
+      "id": "TS09DL2611895",
+      "ownerUserId": "usr_priya",
+      "applicantName": "Meera Nair (Fleet Driver)",
+      "mobileMasked": "+91 96*** **218",
+      "category": "Driving Licence",
+      "serviceName": "International Driving Permit (IDP)",
+      "rtoCode": "TS-09",
+      "rtoName": "Hyderabad Central (Khairatabad) RTA",
+      "state": "Telangana",
+      "submittedDate": "2026-11-24",
+      "estimatedCompletion": "2026-12-02",
+      "currentStage": 6,
+      "overallStatus": "Dispatched",
+      "feePaid": 1000,
+      "counterNo": "IDP Counter 02",
+      "dispatchTrackingNo": "ET772019442IN",
+      "vehicleRegNo": null,
+      "trackEvaluation": null,
+      "milestones": [
+        {
+          "step": 1,
+          "title": "Application Submitted",
+          "department": "Sarathi Portal",
+          "status": "completed",
+          "timestamp": "2026-11-24 11:05 IST",
+          "remarks": "Passport & visa details uploaded."
+        },
+        {
+          "step": 2,
+          "title": "Fee Settled",
+          "department": "e-Seva Gateway",
+          "status": "completed",
+          "timestamp": "2026-11-24 11:09 IST",
+          "remarks": "INR 1,000 IDP fee confirmed."
+        },
+        {
+          "step": 3,
+          "title": "Document Scrutiny",
+          "department": "Khairatabad RTA",
+          "status": "completed",
+          "timestamp": "2026-11-25 16:30 IST",
+          "remarks": "Active DL validity verified."
+        },
+        {
+          "step": 4,
+          "title": "Biometric Capture",
+          "department": "Counter 02",
+          "status": "completed",
+          "timestamp": "2026-11-27 10:45 IST",
+          "remarks": "Passport verification completed."
+        },
+        {
+          "step": 5,
+          "title": "RTA Officer Approval",
+          "department": "Joint Transport Commissioner",
+          "status": "completed",
+          "timestamp": "2026-11-29 17:15 IST",
+          "remarks": "IDP booklet authorized for 1 year."
+        },
+        {
+          "step": 6,
+          "title": "Booklet Dispatched",
+          "department": "India Post Speed Post",
+          "status": "completed",
+          "timestamp": "2026-12-01 14:00 IST",
+          "remarks": "Delivered via Speed Post #ET772019442IN."
+        }
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "regNo": "DL01CAB4821",
+      "ownerUserId": "usr_aarav",
+      "ownerNameMasked": "A**V S***A",
+      "chassisMasked": "MA3FJEB1S00****92",
+      "engineMasked": "K15BN****411",
+      "makerModel": "Maruti Suzuki Grand Vitara Hybrid",
+      "fuelType": "PETROL / HYBRID",
+      "vehicleClass": "Motor Car (LMV)",
+      "rtoCode": "DL-14",
+      "registrationDate": "2023-06-14",
+      "fitnessValidUpto": "2038-06-13",
+      "insuranceValidUpto": "2027-06-13",
+      "insuranceProvider": "ICICI Lombard General Insurance",
+      "policyNo": "3001/DL-4821902/02",
+      "puccValidUpto": "2027-02-19",
+      "puccCertNo": "DL014-PUCC-992104",
+      "roadTaxStatus": "Paid (Lifetime)",
+      "taxReceiptNo": "DLTAX-2023-88412",
+      "taxAmountPaid": 118500,
+      "hypothecation": "HDFC Bank Ltd (Active)",
+      "rcStatus": "ACTIVE",
+      "hsrpFitted": true,
+      "assignedDriver": "Aarav Sharma",
+      "driverDlNo": "DL14-20190048120",
+      "driverDlValidUpto": "2039-08-14",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "speedKmh": 44,
+      "headingDeg": 112,
+      "ignitionOn": true,
+      "lastGpsPing": "4s ago",
+      "locationLabel": "India Gate Radial Corridor, New Delhi",
+      "guardian": {
+        "enabled": true,
+        "zoneName": "New Delhi NCR Core Zone",
+        "centerLat": 28.6139,
+        "centerLng": 77.209,
+        "radiusMeters": 12000,
+        "breached": false,
+        "lastBreachAt": null
+      }
+    },
+    {
+      "regNo": "MH02ER9044",
+      "ownerUserId": "usr_priya",
+      "ownerNameMasked": "P***A K*****I",
+      "chassisMasked": "MAT627145N*****08",
+      "engineMasked": "REVOTRON****731",
+      "makerModel": "Tata Nexon EV Max XZ+",
+      "fuelType": "PURE ELECTRIC (BEV)",
+      "vehicleClass": "Motor Car (LMV)",
+      "rtoCode": "MH-02",
+      "registrationDate": "2024-03-11",
+      "fitnessValidUpto": "2039-03-10",
+      "insuranceValidUpto": "2027-03-10",
+      "insuranceProvider": "Tata AIG General Insurance",
+      "policyNo": "TAG-MH02-7741209",
+      "puccValidUpto": "EXEMPT (EV)",
+      "puccCertNo": "EV-EXEMPT-001",
+      "roadTaxStatus": "Paid (Lifetime)",
+      "taxReceiptNo": "MHTAX-2024-44901",
+      "taxAmountPaid": 0,
+      "hypothecation": "None (Cleared)",
+      "rcStatus": "ACTIVE",
+      "hsrpFitted": true,
+      "assignedDriver": "Priya Kulkarni",
+      "driverDlNo": "MH02-20210099410",
+      "driverDlValidUpto": "2041-04-20",
+      "lat": 19.1136,
+      "lng": 72.8697,
+      "speedKmh": 38,
+      "headingDeg": 185,
+      "ignitionOn": true,
+      "lastGpsPing": "9s ago",
+      "locationLabel": "Western Express Hwy, Andheri East, Mumbai",
+      "guardian": {
+        "enabled": true,
+        "zoneName": "Mumbai Western Suburbs Depot",
+        "centerLat": 19.1197,
+        "centerLng": 72.8464,
+        "radiusMeters": 10000,
+        "breached": false,
+        "lastBreachAt": null
+      }
+    },
+    {
+      "regNo": "KA01MJ7720",
+      "ownerUserId": "usr_priya",
+      "ownerNameMasked": "R***H N***N",
+      "chassisMasked": "MBLHAW124P*****63",
+      "engineMasked": "HA11ED****009",
+      "makerModel": "Hyundai Creta SX(O) Diesel",
+      "fuelType": "DIESEL (BS-VI)",
+      "vehicleClass": "Motor Car (LMV)",
+      "rtoCode": "KA-01",
+      "registrationDate": "2022-09-28",
+      "fitnessValidUpto": "2037-09-27",
+      "insuranceValidUpto": "2027-09-27",
+      "insuranceProvider": "HDFC ERGO Motor Secure",
+      "policyNo": "HE-KA01-992014",
+      "puccValidUpto": "2026-12-20",
+      "puccCertNo": "KA01-PUCC-551902",
+      "roadTaxStatus": "Paid (Lifetime)",
+      "taxReceiptNo": "KATAX-2022-61209",
+      "taxAmountPaid": 245000,
+      "hypothecation": "ICICI Bank Ltd",
+      "rcStatus": "ACTIVE",
+      "hsrpFitted": true,
+      "assignedDriver": "Rakesh Nair",
+      "driverDlNo": "KA01-20180071230",
+      "driverDlValidUpto": "2038-09-10",
+      "lat": 12.9352,
+      "lng": 77.6245,
+      "speedKmh": 52,
+      "headingDeg": 145,
+      "ignitionOn": true,
+      "lastGpsPing": "6s ago",
+      "locationLabel": "Inner Ring Road, Koramangala, Bengaluru",
+      "guardian": {
+        "enabled": true,
+        "zoneName": "Bengaluru South Fleet Perimeter",
+        "centerLat": 12.9352,
+        "centerLng": 77.6245,
+        "radiusMeters": 8000,
+        "breached": false,
+        "lastBreachAt": null
+      }
+    },
+    {
+      "regNo": "UP16AT3319",
+      "ownerUserId": "usr_aarav",
+      "ownerNameMasked": "A**V S***A (LOGISTICS)",
+      "chassisMasked": "MC2F8HRC0P*****14",
+      "engineMasked": "E494CD****882",
+      "makerModel": "Eicher Pro 2049 CNG Cargo",
+      "fuelType": "CNG",
+      "vehicleClass": "Light Goods Vehicle (LGV)",
+      "rtoCode": "UP-16",
+      "registrationDate": "2023-01-19",
+      "fitnessValidUpto": "2026-12-22",
+      "insuranceValidUpto": "2026-12-28",
+      "insuranceProvider": "New India Assurance Commercial",
+      "policyNo": "NIA-UP16-331904",
+      "puccValidUpto": "2027-04-05",
+      "puccCertNo": "UP16-PUCC-220491",
+      "roadTaxStatus": "Paid (Annual)",
+      "taxReceiptNo": "UPTAX-2026-10924",
+      "taxAmountPaid": 18400,
+      "hypothecation": "State Bank of India",
+      "rcStatus": "ACTIVE",
+      "hsrpFitted": true,
+      "assignedDriver": "Manoj Tiwari",
+      "driverDlNo": "UP16-20160033819",
+      "driverDlValidUpto": "2032-05-12",
+      "lat": 28.5892,
+      "lng": 77.3812,
+      "speedKmh": 62,
+      "headingDeg": 245,
+      "ignitionOn": true,
+      "lastGpsPing": "2s ago",
+      "locationLabel": "Noida-Greater Noida Expressway, Sector 128",
+      "guardian": {
+        "enabled": true,
+        "zoneName": "Noida Logistics Hub Sector 63",
+        "centerLat": 28.6279,
+        "centerLng": 77.3649,
+        "radiusMeters": 4000,
+        "breached": true,
+        "lastBreachAt": "2026-12-03 07:45 IST"
+      }
+    },
+    {
+      "regNo": "TS09UB5502",
+      "ownerUserId": "usr_priya",
+      "ownerNameMasked": "M***A N**R",
+      "chassisMasked": "MALBM51BLP*****77",
+      "engineMasked": "G4LA****295",
+      "makerModel": "Honda City e:HEV ZX",
+      "fuelType": "PETROL / HYBRID",
+      "vehicleClass": "Motor Car (LMV)",
+      "rtoCode": "TS-09",
+      "registrationDate": "2024-08-05",
+      "fitnessValidUpto": "2039-08-04",
+      "insuranceValidUpto": "2027-08-04",
+      "insuranceProvider": "Bajaj Allianz General Insurance",
+      "policyNo": "BA-TS09-550288",
+      "puccValidUpto": "2027-08-04",
+      "puccCertNo": "TS09-PUCC-883102",
+      "roadTaxStatus": "Paid (Lifetime)",
+      "taxReceiptNo": "TSTAX-2024-77201",
+      "taxAmountPaid": 192000,
+      "hypothecation": "None (Cleared)",
+      "rcStatus": "ACTIVE",
+      "hsrpFitted": true,
+      "assignedDriver": "Meera Nair",
+      "driverDlNo": "TS09-20200055012",
+      "driverDlValidUpto": "2040-07-01",
+      "lat": 17.4126,
+      "lng": 78.4583,
+      "speedKmh": 28,
+      "headingDeg": 65,
+      "ignitionOn": true,
+      "lastGpsPing": "7s ago",
+      "locationLabel": "Khairatabad Somajiguda Circle, Hyderabad",
+      "guardian": {
+        "enabled": false,
+        "zoneName": "Hyderabad Central Zone",
+        "centerLat": 17.4126,
+        "centerLng": 78.4583,
+        "radiusMeters": 9000,
+        "breached": false,
+        "lastBreachAt": null
+      }
+    }
+  ],
+  "challans": [
+    {
+      "challanId": "CH2026DL88412",
+      "ownerUserId": "usr_aarav",
+      "regNo": "DL01CAB4821",
+      "dlNo": "DL14-20190048120",
+      "violatorMasked": "A**V S***A",
+      "offence": "Exceeding Speed Limit (78 km/h in 60 km/h zone)",
+      "reasonDetail": "Automated Overhead ANPR Doppler Radar captured vehicle travelling at 78.4 km/h on Lane 2 against the notified 60 km/h urban arterial limit.",
+      "section": "Sec 112/183(1) MV Act 1988",
+      "amount": 2000,
+      "location": "DND Flyway Toll Gantry-3, New Delhi",
+      "issuedAt": "2026-11-18 17:42 IST",
+      "cameraOrOfficer": "ITMS ANPR Cam #DL-409",
+      "status": "Pending",
+      "receiptNo": null,
+      "disputeRefId": null,
+      "disputeReason": null,
+      "disputeNotes": null,
+      "disputedAt": null
+    },
+    {
+      "challanId": "CH2026KA41092",
+      "ownerUserId": "usr_priya",
+      "regNo": "KA01MJ7720",
+      "dlNo": "KA01-20180071230",
+      "violatorMasked": "R***H N***N",
+      "offence": "Red Light Jump at Signalized Intersection",
+      "reasonDetail": "Stop-line inductive loop triggered 1.8 seconds after traffic signal phase switched to Red; dual-frame violation evidence archived.",
+      "section": "Sec 119/177 MV Act 1988",
+      "amount": 1000,
+      "location": "Silk Board Junction, Bengaluru",
+      "issuedAt": "2026-11-24 09:16 IST",
+      "cameraOrOfficer": "BTP AI Signal Cam #KA-112",
+      "status": "Pending",
+      "receiptNo": null,
+      "disputeRefId": null,
+      "disputeReason": null,
+      "disputeNotes": null,
+      "disputedAt": null
+    },
+    {
+      "challanId": "CH2026UP33901",
+      "ownerUserId": "usr_aarav",
+      "regNo": "UP16AT3319",
+      "dlNo": "UP16-20160033819",
+      "violatorMasked": "A**V S***A (LOGISTICS)",
+      "offence": "No-Entry Zone Goods Carrier Violation",
+      "reasonDetail": "Light Goods Vehicle entered Sector 18 restricted commercial corridor during peak morning restriction hours (08:00 – 11:00 IST).",
+      "section": "Sec 115/194(1) MV Act Amendment 2019",
+      "amount": 5000,
+      "location": "Sector 18 Market Link Road, Noida",
+      "issuedAt": "2026-11-29 09:34 IST",
+      "cameraOrOfficer": "Noida Traffic ANPR #UP16-28",
+      "status": "Pending",
+      "receiptNo": null,
+      "disputeRefId": null,
+      "disputeReason": null,
+      "disputeNotes": null,
+      "disputedAt": null
+    },
+    {
+      "challanId": "CH2026MH19044",
+      "ownerUserId": "usr_priya",
+      "regNo": "MH02ER9044",
+      "dlNo": "MH02-20210099410",
+      "violatorMasked": "P***A K*****I",
+      "offence": "Improper / No Parking Zone",
+      "reasonDetail": "Hand-held enforcement terminal geo-tagged parked vehicle within 15m of a designated bus bay.",
+      "section": "Sec 122/177 MV Act",
+      "amount": 500,
+      "location": "Linking Road, Bandra West, Mumbai",
+      "issuedAt": "2026-10-14 13:20 IST",
+      "cameraOrOfficer": "Mumbai Traffic e-Device #714",
+      "status": "Paid",
+      "receiptNo": "RCPT-MH-9012441",
+      "disputeRefId": null,
+      "disputeReason": null,
+      "disputeNotes": null,
+      "disputedAt": null
+    }
+  ],
+  "appointments": [
+    {
+      "appointmentId": "APT-DL14-9041",
+      "ownerUserId": "usr_aarav",
+      "applicationId": "DL2026DL0100482",
+      "applicantName": "Aarav Sharma",
+      "mobileMasked": "+91 98*** **412",
+      "rtoCode": "DL-14",
+      "rtoName": "Sarai Kale Khan Automated Track (ADTT)",
+      "serviceType": "Permanent DL Driving Track Test",
+      "date": "2026-12-03",
+      "timeSlot": "09:30 AM – 10:30 AM",
+      "predictedWaitMins": 14,
+      "assignedCounterOrBay": "ADTT Bay 01 (8-Track)",
+      "qrToken": "PVH-QR-DL14-9041-A",
+      "status": "Confirmed",
+      "createdAt": "2026-12-01T11:20:00.000Z"
+    },
+    {
+      "appointmentId": "APT-MH02-3120",
+      "ownerUserId": "usr_priya",
+      "applicationId": "MH02RC2690114",
+      "applicantName": "Priya Kulkarni",
+      "mobileMasked": "+91 97*** **809",
+      "rtoCode": "MH-02",
+      "rtoName": "Andheri West RTO (Mumbai West)",
+      "serviceType": "Vehicle RC Ownership Transfer Biometrics",
+      "date": "2026-12-04",
+      "timeSlot": "03:00 PM – 04:00 PM",
+      "predictedWaitMins": 11,
+      "assignedCounterOrBay": "Vahan Smart Counter 03",
+      "qrToken": "PVH-QR-MH02-3120-P",
+      "status": "Confirmed",
+      "createdAt": "2026-12-02T09:10:00.000Z"
+    }
+  ],
+  "smartTrackSessions": [
+    {
+      "sessionId": "TRK-88201",
+      "rtoCode": "DL-14",
+      "bayId": "DL14-B2",
+      "testModule": "H-Track Parallel Park",
+      "candidateName": "Kabir Malhotra",
+      "applicationId": "DL2026DL1400311",
+      "vehicleClass": "LMV",
+      "timestamp": "2026-12-02 10:42 IST",
+      "kerbTouches": 0,
+      "rollbackDegrees": 0.8,
+      "signalViolations": 0,
+      "seatbeltOrHelmet": true,
+      "elapsedSeconds": 148,
+      "score": 94,
+      "verdict": "PASS"
+    },
+    {
+      "sessionId": "TRK-88200",
+      "rtoCode": "DL-14",
+      "bayId": "DL14-B3",
+      "testModule": "Up-Gradient Ramp",
+      "candidateName": "Ishita Gupta",
+      "applicationId": "DL2026DL1400298",
+      "vehicleClass": "LMV",
+      "timestamp": "2026-12-02 10:15 IST",
+      "kerbTouches": 1,
+      "rollbackDegrees": 2.1,
+      "signalViolations": 0,
+      "seatbeltOrHelmet": true,
+      "elapsedSeconds": 92,
+      "score": 84,
+      "verdict": "PASS"
+    },
+    {
+      "sessionId": "TRK-88199",
+      "rtoCode": "MH-02",
+      "bayId": "MH02-B1",
+      "testModule": "H-Track Parallel Park",
+      "candidateName": "Siddharth Joshi",
+      "applicationId": "MH2026MH0208841",
+      "vehicleClass": "LMV",
+      "timestamp": "2026-12-02 09:50 IST",
+      "kerbTouches": 3,
+      "rollbackDegrees": 1.5,
+      "signalViolations": 0,
+      "seatbeltOrHelmet": true,
+      "elapsedSeconds": 196,
+      "score": 58,
+      "verdict": "FAIL"
+    }
+  ],
+  "vltdVehicles": [
+    {
+      "regNo": "UP16AT3319",
+      "permitType": "National Goods Permit (NP)",
+      "corridor": "Delhi-Mumbai Industrial Corridor (NH-48)",
+      "origin": "Noida Sector 63 Hub",
+      "destination": "Jaipur Logistics Park",
+      "speedKmh": 62,
+      "progressPct": 68,
+      "status": "On Route",
+      "lastPing": "12s ago",
+      "ais140Verified": true
+    },
+    {
+      "regNo": "MH12TR4490",
+      "permitType": "All India Tourist Permit",
+      "corridor": "Mumbai-Pune Expressway",
+      "origin": "Pune Wakad",
+      "destination": "Mumbai Dadar TT",
+      "speedKmh": 74,
+      "progressPct": 44,
+      "status": "Toll Plaza",
+      "lastPing": "4s ago",
+      "ais140Verified": true
+    },
+    {
+      "regNo": "KA01CG9012",
+      "permitType": "State Stage Carriage",
+      "corridor": "Bengaluru-Mysuru Expressway",
+      "origin": "Kengeri Terminal",
+      "destination": "Mysuru Central",
+      "speedKmh": 58,
+      "progressPct": 82,
+      "status": "On Route",
+      "lastPing": "8s ago",
+      "ais140Verified": true
+    }
+  ],
+  "guardianAlerts": [
+    {
+      "alertId": "GRD-2026-9104",
+      "ownerUserId": "usr_aarav",
+      "regNo": "UP16AT3319",
+      "zoneName": "Noida Logistics Hub Sector 63",
+      "distanceMeters": 4580,
+      "radiusMeters": 4000,
+      "timestamp": "2026-12-03 07:45 IST",
+      "channels": [
+        "SMS",
+        "Push"
+      ],
+      "acknowledged": false,
+      "lat": 28.5892,
+      "lng": 77.3812
+    }
+  ]
+}
